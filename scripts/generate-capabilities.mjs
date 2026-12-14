@@ -199,7 +199,7 @@ const md = `# ${productManifest.displayName || repoName} · 代码与能力入�
 > ${desc}
 > 本文件由 [generate-capabilities.mjs](../scripts/generate-capabilities.mjs) 自动生成（${data.generatedAt.slice(0, 10)}）。请修改生成器或事实输入后重新生成，不手改本文件。
 > ${evidenceNotice}
-> 产品身份：\`${productManifest.productId}\`；默认包：\`${productManifest.defaultBundle}\`；仓库：[${productManifest.repository}](https://cnb.cool/${productManifest.repository})。
+> 产品身份：\`${productManifest.productId}\`；默认包：\`${productManifest.defaultBundle}\`；仓库：[${productManifest.repository}](https://github.com/${productManifest.repository})。
 
 ## 从哪里开始
 

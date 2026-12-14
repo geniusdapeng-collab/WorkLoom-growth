@@ -93,6 +93,10 @@ done
 POST_RUNTIME_ASSET_PATHS=(
   scripts/tools/generation-quality.mjs
   scripts/tools/lib/ai-production-defaults.ts
+  scripts/tools/lib/film-evidence.mjs
+  scripts/tools/lib/film-review.mts
+  scripts/tools/lib/film-cover-burn.mts
+  scripts/tools/lib/film-cover-subtitles.mjs
   scripts/tools/rhythm-edit.mts
   scripts/tools/rhythm-post.mts
   scripts/tools/edit-entity.mts
